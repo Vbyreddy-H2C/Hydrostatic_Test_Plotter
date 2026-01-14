@@ -163,7 +163,7 @@ class HydroTestAnalyzer:
             if lines[5] != "":
                 raise ValueError("Line 6 must be a blank line.")
 
-            # --- Dynamically Find Data Start (New Logic) ---
+            # --- Dynamically Find Data Start ---
             # Finds the start by looking for two consecutive data rows.
             data_start_index = -1
             # Iterate up to the second-to-last line to allow checking i+1
